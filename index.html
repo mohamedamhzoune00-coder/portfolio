@@ -1,0 +1,452 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mohamed Amhzoune | Frontend Developer Portfolio</title>
+  <meta name="description"
+    content="Mohamed Amhzoune is a junior frontend developer building polished, performant, accessible web experiences with modern UI systems." />
+  <meta name="author" content="Mohamed Amhzoune" />
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://mohamed-amhzoune.dev/" />
+  <meta name="theme-color" content="#050816" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Mohamed Amhzoune | Frontend Developer" />
+  <meta property="og:description"
+    content="Premium portfolio for Mohamed Amhzoune, a frontend developer focused on React, motion, accessibility, and thoughtful UI." />
+  <meta property="og:url" content="https://mohamed-amhzoune.dev/" />
+  <meta property="og:image" content="assets/og-preview.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Mohamed Amhzoune | Frontend Developer" />
+  <meta name="twitter:description"
+    content="Portfolio showcasing projects, skills, and contact details for Mohamed Amhzoune." />
+  <meta name="twitter:image" content="assets/og-preview.svg" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="icon" href="assets/profile-photo.png" type="image/svg+xml" />
+  <link rel="stylesheet" href="src/styles.css" />
+  <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Mohamed Amhzoune",
+        "jobTitle": "Frontend Developer",
+        "url": "https://mohamed-amhzoune.dev/",
+        "sameAs": ["https://linkedin.com/in/mohamed-amhzoune-dev", "https://github.com/mohamedamhzoune00-coder/AutoElite"],
+        "knowsAbout": ["React", "JavaScript", "TypeScript", "UI Engineering", "Accessibility", "Framer Motion"],
+        "address": { "@type": "PostalAddress", "addressCountry": "Morocco" }
+      }
+    </script>
+</head>
+
+<body>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="mouse-glow" id="mouseGlow"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <header class="navbar" id="navbar">
+    <a class="brand" href="#home" aria-label="Mohamed Amhzoune home"><span>MA</span><strong>Mohamed</strong></a>
+    <nav class="desktop-nav" aria-label="Primary navigation">
+      <button data-target="home" class="active">Home</button>
+      <button data-target="skills">Skills</button>
+      <button data-target="projects">Projects</button>
+      <button data-target="contact">Contact</button>
+    </nav>
+    <div class="nav-actions">
+      <a class="magnetic-button secondary cv-button" href="assets/MOHAMED_AMHZOUNE_FlowCV_Resume_2026-06-26.pdf"
+        download><span>Download CV</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" hidden>
+      <button data-target="home" class="active">Home</button>
+      <button data-target="skills">Skills</button>
+      <button data-target="projects">Projects</button>
+      <button data-target="contact">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero section-pad">
+      <div class="animated-gradient"></div>
+      <div class="hero-inner">
+        <div class="hero-copy reveal">
+          <span class="hero-pill">Available for junior ALL stack roles</span>
+          <p class="greeting">Hi, I am Mohamed</p>
+          <h1>Mohamed Amhzoune</h1>
+          <div class="role-line"><span>Building as a</span><strong id="roleText">ALL stack Developer</strong></div>
+          <p class="hero-description">Junior ALL stack developer crafting fast, accessible, recruiter-ready web
+            experiences with React, clean component systems, and polished interaction design.</p>
+          <div class="hero-actions">
+            <a class="magnetic-button primary" href="#projects"><span>View Projects →</span></a>
+            <a class="magnetic-button secondary" href="mailto:mohamedamhzoune7@gmail.com"><span>Contact Me</span></a>
+          </div>
+          <div class="social-row">
+            <a href="https://linkedin.com/in/mohamed-amhzoune-dev" target="_blank" rel="noreferrer"
+              aria-label="LinkedIn">in</a>
+            <a href="https://github.com/mohamedamhzoune00-coder/AutoElite" target="_blank" rel="noreferrer"
+              aria-label="GitHub">GH</a>
+            <a href="mailto:mohamedamhzoune7@gmail.com" aria-label="Email">@</a>
+          </div>
+        </div>
+        <div class="hero-visual reveal">
+          <div class="avatar-orbit">
+            <span class="orbit one"></span>
+            <span class="orbit two"></span>
+            <div class="avatar-card">
+              <div class="avatar-photo-shell">
+                <img src="assets/profile-photo.png" alt="Portrait of Mohamed Amhzoune"
+                  onerror="this.hidden=true; this.nextElementSibling.hidden=false;" />
+               
+              </div>
+              <p>ALL stack Developer</p>
+              <small>React • Motion • UI Systems</small>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="stats-grid">
+        <article class="stat-card glass-card reveal"><span><i class="fa-solid fa-diagram-project"></i></span><strong><b
+              data-count="12">0</b>+</strong><span>Projects</span></article>
+        <article class="stat-card glass-card reveal"><span>◈</span><strong><b
+              data-count="18">0</b>+</strong><span>Technologies</span></article>
+        <article class="stat-card glass-card reveal"><span>↗</span><strong><b data-count="2">0</b>
+            yrs</strong><span>Learning Journey</span></article>
+      </div>
+    </section>
+
+    <section id="skills" class="section-pad">
+      <div class="section-header reveal">
+        <span class="eyebrow">Technical toolkit</span>
+        <h2>Skill cards built for quick recruiter scanning.</h2>
+        <p>Each skill is shown with category context and an animated level indicator, so the page communicates practical
+          ability without falling into a plain checklist.</p>
+      </div>
+      <div class="skills-grid">
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">⚛</span>
+            <div>
+              <h3>React</h3>
+              <p>Frontend</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>84%</strong></div>
+          <div class="skill-track"><span style="--level:.84"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">JS</span>
+            <div>
+              <h3>JavaScript</h3>
+              <p>Language</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>86%</strong></div>
+          <div class="skill-track"><span style="--level:.86"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">TS</span>
+            <div>
+              <h3>TypeScript</h3>
+              <p>Language</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>72%</strong></div>
+          <div class="skill-track"><span style="--level:.72"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">H5</span>
+            <div>
+              <h3>HTML5</h3>
+              <p>Markup</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>92%</strong></div>
+          <div class="skill-track"><span style="--level:.92"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">CSS</span>
+            <div>
+              <h3>CSS / Tailwind</h3>
+              <p>Styling</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>88%</strong></div>
+          <div class="skill-track"><span style="--level:.88"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">FM</span>
+            <div>
+              <h3>Framer Motion</h3>
+              <p>Animation</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>76%</strong></div>
+          <div class="skill-track"><span style="--level:.76"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">UI</span>
+            <div>
+              <h3>UI / UX Systems</h3>
+              <p>Design</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>74%</strong></div>
+          <div class="skill-track"><span style="--level:.74"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">API</span>
+            <div>
+              <h3>REST APIs</h3>
+              <p>Integration</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>78%</strong></div>
+          <div class="skill-track"><span style="--level:.78"></span></div>
+        </article>
+        <article class="skill-card glass-card reveal">
+          <div class="skill-top"><span class="icon-shell">A11y</span>
+            <div>
+              <h3>Accessibility</h3>
+              <p>Quality</p>
+            </div>
+          </div>
+          <div class="skill-meta"><span>Experience level</span><strong>80%</strong></div>
+          <div class="skill-track"><span style="--level:.80"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="section-pad">
+      <div class="section-header reveal">
+        <span class="eyebrow">Selected work</span>
+        <h2>Projects designed to show product thinking.</h2>
+        <p>Cards include visual context, status, stack, features, source actions, hover motion, tilt interaction, and
+          gradient borders.</p>
+      </div>
+      <div class="projects-grid">
+        <article class="tilt-card project-card reveal">
+          <div class="project-badge">Featured</div>
+          <div class="project-visual dashboard">
+            <div class="visual-toolbar"><span></span><span></span><span></span></div>
+            <div class="visual-grid"><span></span><span></span><span></span><span></span></div>
+            <div class="visual-chart"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-body">
+            <h3>SaaS Analytics Dashboard</h3>
+            <p>A polished operations dashboard with KPI cards, responsive data layouts, command-style navigation, and
+              smooth state transitions.</p>
+            <div class="stack-row"><span>React</span><span>TypeScript</span><span>Charts</span><span>Motion</span></div>
+            <ul class="feature-list">
+              <li>Responsive metrics</li>
+              <li>Filterable tables</li>
+              <li>Accessible components</li>
+            </ul>
+            <div class="project-actions"><a class="magnetic-button secondary"
+                href="https://github.com/mohamedamhzoune00-coder/AutoElite" target="_blank"
+                rel="noreferrer"><span>GitHub</span></a><a class="magnetic-button primary" href="#"><span>Live
+                  Demo</span></a></div>
+          </div>
+        </article>
+        <article class="tilt-card project-card reveal">
+          <div class="project-badge">In progress</div>
+          <div class="project-visual portfolio">
+            <div class="visual-toolbar"><span></span><span></span><span></span></div>
+            <div class="visual-grid"><span></span><span></span><span></span><span></span></div>
+            <div class="visual-chart"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-body">
+            <h3>Developer Portfolio System</h3>
+            <p>A premium personal brand site built around motion, recruiter scanning, structured SEO, and reusable
+              design primitives.</p>
+            <div class="stack-row"><span>React</span><span>SEO</span><span>CSS</span><span>A11y</span></div>
+            <ul class="feature-list">
+              <li>Dynamic sections</li>
+              <li>Structured data</li>
+              <li>Contact workflow</li>
+            </ul>
+            <div class="project-actions"><a class="magnetic-button secondary"
+                href="https://github.com/mohamedamhzoune00-coder/AutoElite" target="_blank"
+                rel="noreferrer"><span>GitHub</span></a><a class="magnetic-button primary" href="#"><span>Live
+                  Demo</span></a></div>
+          </div>
+        </article>
+        <article class="tilt-card project-card reveal">
+          <div class="project-badge">Prototype</div>
+          <div class="project-visual workspace">
+            <div class="visual-toolbar"><span></span><span></span><span></span></div>
+            <div class="visual-grid"><span></span><span></span><span></span><span></span></div>
+            <div class="visual-chart"><i></i><i></i><i></i><i></i></div>
+          </div>
+          <div class="project-body">
+            <h3>Task Flow Workspace</h3>
+            <p>A focused productivity interface inspired by modern issue trackers, with keyboard-friendly flows and tidy
+              interaction states.</p>
+            <div class="stack-row"><span>React</span><span>LocalStorage</span><span>UX</span><span>A11y</span></div>
+            <ul class="feature-list">
+              <li>Kanban layout</li>
+              <li>Priority badges</li>
+              <li>Persistent state</li>
+            </ul>
+            <div class="project-actions"><a class="magnetic-button secondary"
+                href="https://github.com/mohamedamhzoune00-coder/AutoElite" target="_blank"
+                rel="noreferrer"><span>GitHub</span></a><a class="magnetic-button primary" href="#"><span>Live
+                  Demo</span></a></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section-pad contact-section">
+      <div class="section-header reveal">
+        <span class="eyebrow">Contact</span>
+        <h2>A simple path from interest to interview.</h2>
+        <p>Reach out for internships, junior frontend opportunities, freelance UI work, or collaboration.</p>
+      </div>
+      <div class="contact-layout">
+        <div class="contact-methods">
+          <a class="contact-method glass-card reveal" href="mailto:mohamedamhzoune7@gmail.com"><span
+              class="icon-shell"></span><span><small>Email</small><strong>mohamedamhzoune7@gmail.com</strong></span></a>
+          <a class="contact-method glass-card reveal" href="tel:0702118449"><span
+              class="icon-shell">☎</span><span><small>Phone</small><strong>0702118449</strong></span></a>
+          <a class="contact-method glass-card reveal" href="https://linkedin.com/in/mohamed-amhzoune-dev"><span
+              class="icon-shell">in</span><span><small>LinkedIn</small><strong>mohamed-amhzoune-dev</strong></span></a>
+          <a class="contact-method glass-card reveal" href="https://github.com/mohamedamhzoune00-coder/AutoElite"
+            target="_blank" rel="noreferrer"><span
+              class="icon-shell">GH</span><span><small>GitHub</small><strong>mohamedamhzoune00-coder/AutoElite</strong></span></a>
+          <a class="contact-method glass-card reveal" href="#home"><span
+              class="icon-shell">🌐</span><span><small>Portfolio</small><strong>This website</strong></span></a>
+          <a class="contact-method glass-card reveal" href="#contact"><span
+              class="icon-shell">⌖</span><span><small>Location</small><strong>Morocco</strong></span></a>
+        </div>
+        <form class="contact-form glass-card reveal" id="contactForm">
+          <label>Name<input required type="text" name="name" placeholder="Your name" /></label>
+          <label>Email<input required type="email" name="email" placeholder="you@example.com" /></label>
+          <label>Message<textarea required name="message" rows="5"
+              placeholder="Tell me about the role or project."></textarea></label>
+          <button class="magnetic-button primary form-submit" type="submit"><span>Send Message</span></button>
+          <div class="success-message" id="successMessage" hidden>✓ Message ready. Thanks for reaching out.</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer><span>Mohamed Amhzoune</span><span>Built with polished frontend craft.</span></footer>
+
+  <script>
+    document.body.classList.add("js");
+    const sections = [...document.querySelectorAll("main section")];
+    const navButtons = [...document.querySelectorAll("[data-target]")];
+    const navbar = document.getElementById("navbar");
+    const progress = document.getElementById("scrollProgress");
+    const mobileNav = document.getElementById("mobileNav");
+    const menuToggle = document.getElementById("menuToggle");
+    const roles = ["Frontend Developer", "React UI Engineer", "Motion-focused Builder"];
+    let roleIndex = 0;
+
+    navButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        document.getElementById(button.dataset.target).scrollIntoView({ behavior: "smooth" });
+        mobileNav.hidden = true;
+        menuToggle.textContent = "☰";
+      });
+    });
+
+    menuToggle.addEventListener("click", () => {
+      mobileNav.hidden = !mobileNav.hidden;
+      menuToggle.textContent = mobileNav.hidden ? "☰" : "×";
+    });
+
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add("is-visible");
+          entry.target.querySelectorAll(".skill-track span").forEach((bar) => bar.style.transform = `scaleX(${bar.style.getPropertyValue("--level") || 1})`);
+        }
+      });
+    }, { threshold: 0.18 });
+    document.querySelectorAll(".reveal").forEach((item) => revealObserver.observe(item));
+
+    const countObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting || entry.target.dataset.done) return;
+        entry.target.dataset.done = "true";
+        const target = Number(entry.target.dataset.count);
+        let current = 0;
+        const step = Math.max(1, Math.ceil(target / 50));
+        const timer = setInterval(() => {
+          current = Math.min(target, current + step);
+          entry.target.textContent = current;
+          if (current >= target) clearInterval(timer);
+        }, 24);
+      });
+    }, { threshold: 1 });
+    document.querySelectorAll("[data-count]").forEach((item) => countObserver.observe(item));
+
+    function onScroll() {
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      progress.style.transform = `scaleX(${max > 0 ? window.scrollY / max : 0})`;
+      navbar.classList.toggle("is-scrolled", window.scrollY > 18);
+      let active = "home";
+      sections.forEach((section) => {
+        if (section.getBoundingClientRect().top < window.innerHeight * 0.42) active = section.id;
+      });
+      navButtons.forEach((button) => button.classList.toggle("active", button.dataset.target === active));
+      document.title = active === "home" ? "Mohamed Amhzoune | Frontend Developer Portfolio" : `${active[0].toUpperCase() + active.slice(1)} | Mohamed Amhzoune`;
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    onScroll();
+
+    window.addEventListener("mousemove", (event) => {
+      document.getElementById("mouseGlow").style.transform = `translate(${event.clientX - 210}px, ${event.clientY - 210}px)`;
+      document.getElementById("cursorRing").style.transform = `translate(${event.clientX - 17}px, ${event.clientY - 17}px)`;
+    }, { passive: true });
+
+    document.querySelectorAll(".tilt-card").forEach((card) => {
+      card.addEventListener("mousemove", (event) => {
+        const rect = card.getBoundingClientRect();
+        const rotateX = (0.5 - (event.clientY - rect.top) / rect.height) * 9;
+        const rotateY = ((event.clientX - rect.left) / rect.width - 0.5) * 9;
+        card.style.transform = `rotateX(${rotateX}deg) rotateY(${rotateY}deg)`;
+      });
+      card.addEventListener("mouseleave", () => card.style.transform = "");
+    });
+
+    setInterval(() => {
+      roleIndex = (roleIndex + 1) % roles.length;
+      const roleText = document.getElementById("roleText");
+      roleText.style.opacity = "0";
+      roleText.style.filter = "blur(8px)";
+      setTimeout(() => {
+        roleText.textContent = roles[roleIndex];
+        roleText.style.opacity = "1";
+        roleText.style.filter = "blur(0)";
+      }, 220);
+    }, 2600);
+
+    document.getElementById("contactForm").addEventListener("submit", (event) => {
+      event.preventDefault();
+      const message = document.getElementById("successMessage");
+      message.hidden = false;
+      setTimeout(() => message.hidden = true, 3600);
+    });
+
+    const mobile_Nav = document.getElementById('mobileNav');
+    const homeBtn = document.querySelector('[data-target="home"]');
+
+    homeBtn.addEventListener('click', () => {
+      mobileNav.style.display = 'none';
+    });
+
+    // باقي الأزرار تظهر الـ nav
+    document.querySelectorAll('[data-target]').forEach(btn => {
+      if (btn.dataset.target !== 'home') {
+        btn.addEventListener('click', () => {
+          mobileNav.style.display = 'grid';
+        });
+      }
+    });
+
+  </script>
+</body>
+
+</html>

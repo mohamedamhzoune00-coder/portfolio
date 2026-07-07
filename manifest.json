@@ -1,0 +1,16 @@
+{
+  "name": "Mohamed Amhzoune Portfolio",
+  "short_name": "Mohamed.dev",
+  "description": "Frontend developer portfolio for Mohamed Amhzoune.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#050816",
+  "theme_color": "#3B82F6",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
